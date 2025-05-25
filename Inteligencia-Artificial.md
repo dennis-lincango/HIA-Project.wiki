@@ -22,7 +22,69 @@ Con base en estos datos, se desarrollaron visualizaciones que permiten identific
 Este análisis no solo permite obtener una visión descriptiva del mercado, sino que también sienta las bases para futuras aplicaciones predictivas en el campo de la Inteligencia Artificial, como sistemas de recomendación, análisis de precios y estrategias de mercado.
 
 ## 2. Marco teórico de las tecnologías/librerías usadas 
+En este proyecto, se aplicaron diversas tecnologías y librerías de Python para llevar a cabo el procesamiento, análisis y visualización de datos comerciales relacionados con productos electrónicos. A continuación, se describen las principales herramientas y tecnologías utilizadas:
+**✨ Fuente de Datos**
+Kaggle (E-Product Pricing Dataset)
+Kaggle es una plataforma reconocida por ofrecer datasets públicos para análisis y modelado.
+
+**Tecnologías y Librerías Utilizadas**
+
+**✨ 1. Pandas**
+**Versión:** 2.2.3
+
+**Función:** Manipulación y análisis de datos.
+
+**Importancia:** Fue la herramienta principal para cargar, limpiar, unir y transformar los datos del conjunto original y los datos sintéticos generados con Faker.
+
+**✨2. NumPy**
+**Versión**: 2.0.2
+
+**Función:** Operaciones matemáticas y estadísticas de alto rendimiento.
+
+**Uso:** Soporte para operaciones vectorizadas durante el procesamiento de datos y cálculo de métricas.
+
+**✨3. Faker**
+**Versión:** 37.3.0
+
+**Función:** Generación de datos sintéticos realistas (nombres, precios, marcas, tiendas, etc.).
+
+**Uso:** Se utilizó para simular 2,600 nuevos registros y ampliar el conjunto de datos de forma controlada, almacenando los resultados en una base de datos en Azure.
+
+**✨4. Matplotlib y Matplotlib-inline**
+**Versión:** 3.9.4 / 0.1.7
+
+**Función:** Visualización gráfica estática.
+
+**Uso:** Creación de gráficos de barras para visualizar los productos más vendidos por marca, los productos más caros por categoría y los menos vendidos por comerciante.
+
+**✨5. Bokeh**
+**Versión:** 3.4.3
+
+**Función:** Visualización interactiva.
+
+**Uso:** Complemento para representar los datos de forma dinámica, especialmente útil para publicaciones web o notebooks interactivos.
+
+**✨6. Pygwalker**
+**Versión:** 0.4.9.15
+
+**Función:** Exploración visual de datos (similar a Tableau pero en Python).
+
+**Uso:** Exploración rápida de patrones en los datos y apoyo en la toma de decisiones sobre cómo agrupar y visualizar los resultados.
+
 ## 3. Descripción del dataset usado 
+
+
+                    [prices.amountMax] 
+                    [prices.amountMin] 
+                    [prices.availability] 
+                    [prices.isSale]
+                    [prices.merchant]
+                    [prices.shipping] 
+                    Brand NVARCHAR(100),
+                    categories NVARCHAR(255),
+                    name NVARCHAR(255),
+                    weight NVARCHAR(50)
+
 ## 4. Descripción de los pasos realizados en el proyecto 
 ### 4.1. Incluir una breve descripción de las visualizaciones generadas 
 ## 5. Conclusiones 
