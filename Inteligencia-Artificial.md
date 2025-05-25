@@ -73,18 +73,19 @@ Kaggle es una plataforma reconocida por ofrecer datasets públicos para análisi
 
 ## 3. Descripción del dataset usado 
 
-
-                    [prices.amountMax] 
-                    [prices.amountMin] 
-                    [prices.availability] 
-                    [prices.isSale]
-                    [prices.merchant]
-                    [prices.shipping] 
-                    Brand NVARCHAR(100),
-                    categories NVARCHAR(255),
-                    name NVARCHAR(255),
-                    weight NVARCHAR(50)
-
+| Columna              | Descripción |
+| -------------        |:-------------:|
+| prices.amountMax.    | Precio máximo del producto. En caso de descuento, podría ser el precio original. |
+| prices.amountMin     | Precio mínimo actual del producto. En rebajas, es el precio con descuento. |
+| prices.availability  | Estado de disponibilidad del producto (ej. "In Stock", "Out of Stock").|
+| prices.isSale        | Indica si el producto está en oferta (True/False).|
+| prices.merchant      | Nombre del comerciante o tienda que ofrece el producto.|
+| prices.shipping      | Costo del envío del producto.|
+| Brand                | Marca del producto.|
+| categories           | Categoría o subcategorías del producto. |
+| name                 | Nombre del producto.|
+| weight               | Peso del producto (usualmente en gramos o libras, como texto).|
+      
 ## 4. Descripción de los pasos realizados en el proyecto 
 ### 4.1. Incluir una breve descripción de las visualizaciones generadas 
 ## 5. Conclusiones 
