@@ -1,4 +1,4 @@
-# Exploración de Precios y Ventas de Productos Electrónicos con Apoyo en la Inteligencia Artificial
+# Análisis del mercado de productos electrónicos con Apoyo en la Inteligencia Artificial
 
 ![image](https://github.com/user-attachments/assets/399a6c41-3275-4820-9a83-4e4d74f4f8aa)
 
