@@ -7,9 +7,9 @@
 
 En el ámbito de la Inteligencia Artificial (IA), el análisis de datos constituye una fase importante para la creación de modelos predictivos, sistemas de recomendación y toma de decisiones inteligentes
 
-En esta práctica, se aplicaron herramientas y técnicas orientadas al procesamiento y análisis de datos con el objetivo de explorar el mercado de productos electrónicos. Inicialmente, se utilizó un conjunto de datos compuesto por 7,497 registros, proveniente de la plataforma [Kaggle](https://www.kaggle.com/datasets/arashnic/e-product-pricing/data), el cual incluye información detallada sobre productos, precios, marcas y comerciantes.
+En esta práctica, se aplicaron herramientas y técnicas orientadas al procesamiento y análisis de datos con el objetivo de explorar el mercado de productos electrónicos. Inicialmente, se utilizó un conjunto de datos compuesto por 7249 registros, proveniente de la plataforma [Kaggle](https://www.kaggle.com/datasets/arashnic/e-product-pricing/data), el cual incluye información detallada sobre productos, precios, marcas y comerciantes.
 
-Para ampliar el volumen de información y simular un entorno más robusto, se generaron 2,600 registros adicionales mediante la librería Faker, los cuales fueron almacenados en una base de datos en Microsoft Azure. Posteriormente, ambos conjuntos fueron unificados en un único dataframe para su análisis conjunto.
+Para ampliar el volumen de información y simular un entorno más robusto, se generaron 2751 registros adicionales mediante la librería Faker, los cuales fueron almacenados en una base de datos en Microsoft Azure. Posteriormente, ambos conjuntos fueron unificados en un único dataframe para su análisis conjunto.
 
 Con base en estos datos, se desarrollaron visualizaciones que permiten identificar patrones relevantes en la dinámica comercial:
 
@@ -69,6 +69,12 @@ Kaggle es una plataforma reconocida por ofrecer datasets públicos para análisi
 
 **Función:** Exploración visual de datos (similar a Tableau pero en Python).
 
+**✨7. SQLAlchemy**
+**Versión:** 2.0.41
+
+**Función:** ORM para interactuar con bases de datos SQL en Python.
+
+
 **Uso:** Exploración rápida de patrones en los datos y apoyo en la toma de decisiones sobre cómo agrupar y visualizar los resultados.
 
 ## 3. Descripción del dataset usado 
@@ -87,6 +93,23 @@ Kaggle es una plataforma reconocida por ofrecer datasets públicos para análisi
 | weight               | Peso del producto (usualmente en gramos o libras, como texto).|
       
 ## 4. Descripción de los pasos realizados en el proyecto 
+### Crear una base de datos en Azure
+![image](https://github.com/user-attachments/assets/0a26ef53-438b-4bfa-9b5f-306bdfb2f5fc)
+
+### Dentro de las configuraciones crear un grupo de recursos y un servidor
+![image](https://github.com/user-attachments/assets/3d9e39ff-f43f-4202-bb5b-d7eacaeef549)
+
+### Configurar las reglas de entrada del Firewall 
+Se habilitó el acceso desde cualquier dirección IP para permitir conexiones externas al servidor.
+![image](https://github.com/user-attachments/assets/26f8de75-4a80-4941-ba85-f26f5f3dff1c)
+
+### Descargar el ODBC para SQL [versión 17](https://learn.microsoft.com/en-us/sql/connect/odbc/download-odbc-driver-for-sql-server?view=sql-server-ver17#version-17)
+![image](https://github.com/user-attachments/assets/c3343faa-2d58-4b85-92dc-bc0467df3902)
+
+### Testear la conexión
+![image](https://github.com/user-attachments/assets/baf59135-0f4a-4bd9-81c8-6153ac996fa9)
+
+
 ### 4.1. Incluir una breve descripción de las visualizaciones generadas 
 ## 5. Conclusiones 
 ## 6. Bibliografía.
