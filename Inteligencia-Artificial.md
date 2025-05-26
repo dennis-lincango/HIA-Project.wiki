@@ -93,10 +93,10 @@ Kaggle es una plataforma reconocida por ofrecer datasets públicos para análisi
 | weight               | Peso del producto (usualmente en gramos o libras, como texto).|
       
 ## 4. Descripción de los pasos realizados en el proyecto 
-### Crear una base de datos en Azure
+### Aplicar la oferta de estudiantes de Azure para obtener el servicio gratuito
 ![image](https://github.com/user-attachments/assets/0a26ef53-438b-4bfa-9b5f-306bdfb2f5fc)
 
-### Dentro de las configuraciones crear un grupo de recursos y un servidor
+### Crear un grupo de recursos y un servidor SQL para alojar la base de datos
 ![image](https://github.com/user-attachments/assets/3d9e39ff-f43f-4202-bb5b-d7eacaeef549)
 
 ### Configurar las reglas de entrada del Firewall (se permitió acceso desde cualquier IP)
