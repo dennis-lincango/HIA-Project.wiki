@@ -99,8 +99,7 @@ Kaggle es una plataforma reconocida por ofrecer datasets públicos para análisi
 ### Dentro de las configuraciones crear un grupo de recursos y un servidor
 ![image](https://github.com/user-attachments/assets/3d9e39ff-f43f-4202-bb5b-d7eacaeef549)
 
-### Configurar las reglas de entrada del Firewall 
-Se habilitó el acceso desde cualquier dirección IP para permitir conexiones externas al servidor.
+### Configurar las reglas de entrada del Firewall (se permitió acceso desde cualquier IP)
 ![image](https://github.com/user-attachments/assets/26f8de75-4a80-4941-ba85-f26f5f3dff1c)
 
 ### Descargar el ODBC para SQL [versión 17](https://learn.microsoft.com/en-us/sql/connect/odbc/download-odbc-driver-for-sql-server?view=sql-server-ver17#version-17)
