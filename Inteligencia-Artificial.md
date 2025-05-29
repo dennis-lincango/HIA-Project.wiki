@@ -13,11 +13,9 @@ Para ampliar el volumen de información y simular un entorno más robusto, se ge
 
 Con base en estos datos, se desarrollaron visualizaciones que permiten identificar patrones relevantes en la dinámica comercial:
 
-* Productos más vendidos por marca
-
-* Productos más caros por categoría
-
-* Productos menos vendidos por comerciante
+ 📈 Top de 20 marcas con menos productos vendidos
+ 📊 Marcas con mayor cantidad de productos en stock
+ 📊 Gráfica comparativa de los precios máximos de venta de una selección de productos electrónicos
 
 Este análisis no solo permite obtener una visión descriptiva del mercado, sino que también sienta las bases para futuras aplicaciones predictivas en el campo de la Inteligencia Artificial, como sistemas de recomendación, análisis de precios y estrategias de mercado.
 
@@ -126,23 +124,26 @@ import pygwalker as pyg
 import json
 
 ## Unión entre el CSV y el SQL
-### En base a la columna brand se realiza la unión
+### Generamos 2751 Datos con la librería Faker y agregamos los 7249 del .csv
+### En base a la columna brand se realizó la unión
 
 ## Visualizaciones a través de Matplotlib
 
 ![image](https://github.com/user-attachments/assets/1a614dcf-86c3-4e86-b009-664bbe4c97fd)
 
-### Interpretación
+### 📈 Interpretación
 El gráfico ofrece una visión clara de las marcas y los tipos de productos que no han logrado un alto volumen de ventas, al menos en la cantidad de productos vendidos dentro de este dataset.
+
 
 ![image](https://github.com/user-attachments/assets/82d73e83-5827-47e0-9ab6-a59149bc68cf)
 
-### Interpretación
+### 📈 Interpretación
 Este gráfico es útil para entender la distribución del inventario entre las principales marcas de productos electrónicos. Las empresas con mayores cantidades de stock (como Apple y Samsung) pueden tener una mayor capacidad de suministro, una demanda constante o estrategias de inventario que implican mantener grandes volúmenes. Para las marcas con menor stock en este "top" (como Sony y LG), podría indicar una gestión de inventario más ajustada, una demanda ligeramente menor o diferentes estrategias de producción y distribución.
+
 
 ![image](https://github.com/user-attachments/assets/f2320c6b-4b0f-47f6-a999-443f393998f5)
 
-### Interpretación
+### 📈 Interpretación
 Este gráfico permite comparar los precios máximos de venta de una selección de productos electrónicos. Revela la amplia gama de precios dentro del dataset y destaca los productos "premium" o de gama alta (como ciertos televisores y el MacBook Pro). Para los analistas de marketing o ventas, esta información es crucial para entender el posicionamiento de precios de diferentes productos y marcas en el mercado.
 
 ## 5. Conclusiones 
