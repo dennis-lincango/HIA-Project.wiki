@@ -13,9 +13,11 @@ Para ampliar el volumen de información y simular un entorno más robusto, se ge
 
 Con base en estos datos, se desarrollaron visualizaciones que permiten identificar patrones relevantes en la dinámica comercial:
 
- 📈 Top de 20 marcas con menos productos vendidos
- 📊 Marcas con mayor cantidad de productos en stock
- 📊 Gráfica comparativa de los precios máximos de venta de una selección de productos electrónicos
+ 📈 Top de 20 marcas con menos productos vendidos.
+
+ 📊 Marcas con mayor cantidad de productos en stock.
+
+ 📊 Gráfica comparativa de los precios máximos de venta de una selección de productos electrónicos.
 
 Este análisis no solo permite obtener una visión descriptiva del mercado, sino que también sienta las bases para futuras aplicaciones predictivas en el campo de la Inteligencia Artificial, como sistemas de recomendación, análisis de precios y estrategias de mercado.
 
@@ -91,58 +93,45 @@ Kaggle es una plataforma reconocida por ofrecer datasets públicos para análisi
 | weight               | Peso del producto (usualmente en gramos o libras, como texto).|
       
 ## 4. Descripción de los pasos realizados en el proyecto 
-### Aplicar la oferta de estudiantes de Azure para obtener el servicio gratuito
+### 1) Aplicar la oferta de estudiantes de Azure para obtener el servicio gratuito
 ![image](https://github.com/user-attachments/assets/0a26ef53-438b-4bfa-9b5f-306bdfb2f5fc)
 
-### Crear un grupo de recursos y un servidor SQL para alojar la base de datos
+### 2) Crear un grupo de recursos y un servidor SQL para alojar la base de datos
 ![image](https://github.com/user-attachments/assets/3d9e39ff-f43f-4202-bb5b-d7eacaeef549)
 
-### Al tener la base de datos en Azure, se configuraron las reglas de firewall permitiendo acceso desde cualquier IP
+### 3) Al tener la base de datos en Azure, se configuraron las reglas de firewall permitiendo acceso desde cualquier IP
 ![image](https://github.com/user-attachments/assets/26f8de75-4a80-4941-ba85-f26f5f3dff1c)
 
-### Descargar el ODBC para SQL [versión 17](https://learn.microsoft.com/en-us/sql/connect/odbc/download-odbc-driver-for-sql-server?view=sql-server-ver17#version-17)
+### 4) Descargar el ODBC para SQL [versión 17](https://learn.microsoft.com/en-us/sql/connect/odbc/download-odbc-driver-for-sql-server?view=sql-server-ver17#version-17)
 ![image](https://github.com/user-attachments/assets/c3343faa-2d58-4b85-92dc-bc0467df3902)
 
-### Testear la conexión
+### 5) Testear la conexión
 ![image](https://github.com/user-attachments/assets/baf59135-0f4a-4bd9-81c8-6153ac996fa9)
 
 
-## Importación de librerías
-import pandas as pd
-from config.config import CONNECTION_STRING
+## 6) Importación de librerías
+<img width="474" alt="image" src="https://github.com/user-attachments/assets/ede348d3-1186-4615-91b7-3540f4c14720" />
 
-import matplotlib.pyplot as plt
-from matplotlib.ticker import MaxNLocator
 
-from bokeh.palettes import Category20, Category20c
-from bokeh.models import ColumnDataSource
-from bokeh.plotting import figure, output_file, show
-from bokeh.models import LabelSet
-from bokeh.io import output_notebook
+## 7) Proceso de Unión de Datos: CSV y SQL
+Para conformar el dataset final, se llevó a cabo un proceso de unión. Inicialmente, se generaron 2751 registros utilizando la librería Faker. Posteriormente, estos datos fueron combinados con los 7249 registros extraídos del archivo CSV. La integración de ambas fuentes resultó en un volumen total de 10000 datos.
 
-import pygwalker as pyg
-import json
-
-## Unión entre el CSV y el SQL
-### Generamos 2751 Datos con la librería Faker y agregamos los 7249 del .csv
-### En base a la columna brand se realizó la unión
+## 8) Creación de Gráficas
+Finalmente, se llevó a cabo un análisis de las reglas de negocio para la creación de las gráficas.
 
 ## Visualizaciones a través de Matplotlib
 
 ![image](https://github.com/user-attachments/assets/1a614dcf-86c3-4e86-b009-664bbe4c97fd)
-
 ### 📈 Interpretación
 El gráfico ofrece una visión clara de las marcas y los tipos de productos que no han logrado un alto volumen de ventas, al menos en la cantidad de productos vendidos dentro de este dataset.
 
 
 ![image](https://github.com/user-attachments/assets/82d73e83-5827-47e0-9ab6-a59149bc68cf)
-
 ### 📈 Interpretación
 Este gráfico es útil para entender la distribución del inventario entre las principales marcas de productos electrónicos. Las empresas con mayores cantidades de stock (como Apple y Samsung) pueden tener una mayor capacidad de suministro, una demanda constante o estrategias de inventario que implican mantener grandes volúmenes. Para las marcas con menor stock en este "top" (como Sony y LG), podría indicar una gestión de inventario más ajustada, una demanda ligeramente menor o diferentes estrategias de producción y distribución.
 
 
 ![image](https://github.com/user-attachments/assets/f2320c6b-4b0f-47f6-a999-443f393998f5)
-
 ### 📈 Interpretación
 Este gráfico permite comparar los precios máximos de venta de una selección de productos electrónicos. Revela la amplia gama de precios dentro del dataset y destaca los productos "premium" o de gama alta (como ciertos televisores y el MacBook Pro). Para los analistas de marketing o ventas, esta información es crucial para entender el posicionamiento de precios de diferentes productos y marcas en el mercado.
 
