@@ -7,7 +7,7 @@
 
 En el ámbito de la Inteligencia Artificial (IA), el análisis de datos constituye una fase importante para la creación de modelos predictivos, sistemas de recomendación y toma de decisiones inteligentes
 
-En esta práctica, se aplicaron herramientas y técnicas orientadas al procesamiento y análisis de datos con el objetivo de explorar el mercado de productos electrónicos. Inicialmente, se utilizó un conjunto de datos compuesto por 7249 registros, proveniente de la plataforma [Kaggle](https://www.kaggle.com/datasets/arashnic/e-product-pricing/data), el cual incluye información detallada sobre productos, precios, marcas y comerciantes.
+En esta práctica, se aplicaron herramientas y técnicas orientadas al procesamiento y análisis de datos con el objetivo de explorar el mercado de productos electrónicos. Inicialmente, se utilizó un conjunto de datos compuesto por 7249 registros, proveniente de la plataforma [Kaggle](https://www.kaggle.com/datasets/arashnic/e-product-pricing/data), el cual incluye información detallada sobre productos, precios, marcas y comerciantes.(Marketing: Electronic Products And Pricing Data, 2020)
 
 Para ampliar el volumen de información y simular un entorno más robusto, se generaron 2751 registros adicionales mediante la librería Faker, los cuales fueron almacenados en una base de datos en Microsoft Azure. Posteriormente, ambos conjuntos fueron unificados en un único dataframe para su análisis conjunto.
 
@@ -22,7 +22,7 @@ Con base en estos datos, se desarrollaron visualizaciones que permiten identific
 Este análisis no solo permite obtener una visión descriptiva del mercado, sino que también sienta las bases para futuras aplicaciones predictivas en el campo de la Inteligencia Artificial, como sistemas de recomendación, análisis de precios y estrategias de mercado.
 
 ## 2. Marco teórico de las tecnologías/librerías usadas 
-En este proyecto, se aplicaron diversas tecnologías y librerías de Python para llevar a cabo el procesamiento, análisis y visualización de datos comerciales relacionados con productos electrónicos. A continuación, se describen las principales herramientas y tecnologías utilizadas:
+En este proyecto, se aplicaron diversas tecnologías y librerías de Python para llevar a cabo el procesamiento, análisis y visualización de datos comerciales relacionados con productos electrónicos.(GeeksforGeeks, 2024). A continuación, se describen las principales herramientas y tecnologías utilizadas:
 **✨ Fuente de Datos**
 Kaggle (E-Product Pricing Dataset)
 Kaggle es una plataforma reconocida por ofrecer datasets públicos para análisis y modelado.
@@ -128,14 +128,32 @@ import json
 ## Unión entre el CSV y el SQL
 ### En base a la columna brand se realiza la unión
 
-#Visualizaciones a través de Matplotlib
+## Visualizaciones a través de Matplotlib
 
 ![image](https://github.com/user-attachments/assets/1a614dcf-86c3-4e86-b009-664bbe4c97fd)
 
+### Interpretación
+El gráfico ofrece una visión clara de las marcas y los tipos de productos que no han logrado un alto volumen de ventas, al menos en la cantidad de productos vendidos dentro de este dataset.
+
 ![image](https://github.com/user-attachments/assets/82d73e83-5827-47e0-9ab6-a59149bc68cf)
+
+### Interpretación
+Este gráfico es útil para entender la distribución del inventario entre las principales marcas de productos electrónicos. Las empresas con mayores cantidades de stock (como Apple y Samsung) pueden tener una mayor capacidad de suministro, una demanda constante o estrategias de inventario que implican mantener grandes volúmenes. Para las marcas con menor stock en este "top" (como Sony y LG), podría indicar una gestión de inventario más ajustada, una demanda ligeramente menor o diferentes estrategias de producción y distribución.
 
 ![image](https://github.com/user-attachments/assets/f2320c6b-4b0f-47f6-a999-443f393998f5)
 
-### 4.1. Incluir una breve descripción de las visualizaciones generadas 
+### Interpretación
+Este gráfico permite comparar los precios máximos de venta de una selección de productos electrónicos. Revela la amplia gama de precios dentro del dataset y destaca los productos "premium" o de gama alta (como ciertos televisores y el MacBook Pro). Para los analistas de marketing o ventas, esta información es crucial para entender el posicionamiento de precios de diferentes productos y marcas en el mercado.
+
 ## 5. Conclusiones 
+
+1) El procedimiento ejecutado representa un ciclo de vida completo del análisis de datos. Es escalable, está centrado en generar valor a través de la visualización y, por ello, es aplicable a diversos desafíos de negocio.
+
+2) A través de esta práctica, se adquirió el conocimiento fundamental para llevar a cabo un análisis de datos integral. La habilidad de fusionar y aprovechar distintos tipos de información resultó clave para interpretar los gráficos generados
+
+
 ## 6. Bibliografía.
+
+Marketing: Electronic Products and Pricing Data. (2020, 19 diciembre). Kaggle. https://www.kaggle.com/datasets/arashnic/e-product-pricing
+
+GeeksforGeeks. (2024, 26 diciembre). Exploratory Data Analysis (EDA) with NumPy, Pandas, Matplotlib and Seaborn. GeeksforGeeks. https://www.geeksforgeeks.org/eda-with-NumPy-Pandas-Matplotlib-Seaborn/
