@@ -109,6 +109,33 @@ Kaggle es una plataforma reconocida por ofrecer datasets públicos para análisi
 ![image](https://github.com/user-attachments/assets/baf59135-0f4a-4bd9-81c8-6153ac996fa9)
 
 
+## Importación de librerías
+import pandas as pd
+from config.config import CONNECTION_STRING
+
+import matplotlib.pyplot as plt
+from matplotlib.ticker import MaxNLocator
+
+from bokeh.palettes import Category20, Category20c
+from bokeh.models import ColumnDataSource
+from bokeh.plotting import figure, output_file, show
+from bokeh.models import LabelSet
+from bokeh.io import output_notebook
+
+import pygwalker as pyg
+import json
+
+## Unión entre el CSV y el SQL
+### En base a la columna brand se realiza la unión
+
+#Visualizaciones a través de Matplotlib
+
+![image](https://github.com/user-attachments/assets/1a614dcf-86c3-4e86-b009-664bbe4c97fd)
+
+![image](https://github.com/user-attachments/assets/82d73e83-5827-47e0-9ab6-a59149bc68cf)
+
+![image](https://github.com/user-attachments/assets/f2320c6b-4b0f-47f6-a999-443f393998f5)
+
 ### 4.1. Incluir una breve descripción de las visualizaciones generadas 
 ## 5. Conclusiones 
 ## 6. Bibliografía.
